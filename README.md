@@ -4,18 +4,10 @@ Kumpulan Tools Generator Konten.
 - AIagency1-6
 </br>
 <img 
-  src="https://smartmultitechsolution.github.io/tools/assets/tools-guru.webp" 
+  src="https://smartmultitechsolution.github.io/tools/assets/generator-konten.webp" 
   alt="Generator Aplikasi" 
   width="50%" 
   loading="lazy" 
   decoding="async"
 />
 - Modul Applikasi : RUANGGURU
-</br>
-<img 
-  src="https://smartmultitechsolution.github.io/tools/assets/modul-aplikasi.webp" 
-  alt="Generator Aplikasi" 
-  width="50%" 
-  loading="lazy" 
-  decoding="async"
-/>
